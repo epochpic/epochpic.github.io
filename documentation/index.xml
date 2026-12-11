@@ -2774,7 +2774,10 @@ specifying the Coulomb logarithm to use when scattering the
 particles or to the special value &amp;ldquo;auto&amp;rdquo;. If &amp;ldquo;auto&amp;rdquo; is used then the
 routine will calculate a value based on the local temperature and
 density of the particle species being scattered, along with the two
-particle charges. If omitted, the default value is &amp;ldquo;auto&amp;rdquo;.&lt;/p>
+particle charges. If omitted, the default value is &amp;ldquo;auto&amp;rdquo;. Must be&lt;/p>
+&lt;blockquote>
+&lt;p>0.0.&lt;/p>
+&lt;/blockquote>
 &lt;/li>
 &lt;li>
 &lt;p>&lt;code>collide&lt;/code> - This sets up a symmetric square matrix of
