@@ -35,7 +35,8 @@ Sentoku-Kemp algorithm will be used.
     particles or to the special value "auto". If "auto" is used then the
     routine will calculate a value based on the local temperature and
     density of the particle species being scattered, along with the two
-    particle charges. If omitted, the default value is "auto".
+    particle charges. If omitted, the default value is "auto". Must be
+    > 0.0.
 
 -   `collide` - This sets up a symmetric square matrix of
     size $nspecies \times nspecies$ containing the collision frequency
