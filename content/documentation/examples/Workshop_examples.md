@@ -58,7 +58,7 @@ These instructions should work in your host institute if you have git.
 1.  Login to workstation using guest account.
 2.  Open a terminal.
 3.  Type the following command at the prompt:
-    `git clone --recursive https://github.com/Warwick-Plasma/epoch.git`
+    `git clone --recursive https://github.com/epochpic/epoch.git`
 
 You will now have a directory called 'epoch'. Inside this directory will
 be three EPOCH sub-directories epoch1d, epoch2d and epoch3d, an SDF
@@ -73,7 +73,7 @@ parallel job: `> echo Data | mpiexec -n 4 bin/epoch2d`
 
 **Note:** If you don't have git on your home computer you can always
 download a tar file of epoch when you return to your lab. This you get
-from the ['Releases'](https://github.com/Warwick-Plasma/epoch/releases)
+from the ['Releases'](https://github.com/epochpic/epoch/releases)
 section on the EPOCH GitHub webpage. However I recommend
 you get, and learn, git and join the 21st century.
 

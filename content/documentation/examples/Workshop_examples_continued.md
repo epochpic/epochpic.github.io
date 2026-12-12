@@ -844,7 +844,7 @@ code will fail to run if the needed species are not specified.
 ### Bug reports, feature requests and questions {#bug_reports_feature_requests_and_questions}
 
 All questions and requests after the workshop should be posted on the
-GitHub EPOCH project [web page](https://github.com/Warwick-Plasma/epoch)
+GitHub EPOCH project [web page](https://github.com/epochpic/epoch)
 
 ### The VisIt programme {#the_visit_programme}
 
