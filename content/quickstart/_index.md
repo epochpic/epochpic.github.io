@@ -35,15 +35,15 @@ into a Linux terminal.
 
 These instructions should work in your host institute if you have git. To install EPOCH, open a linux terminal and type into a command line:
 ```perl
-git clone --recursive https://github.com/Warwick-Plasma/epoch.git
+git clone --recursive https://github.com/epochpic/epoch.git
 ```
 
 You will now have a directory called 'epoch'. Inside this directory will
 be three EPOCH sub-directories `epoch1d`, `epoch2d` and `epoch3d`, an `SDF`
 directory and a few other files. EPOCH is split into 3 codes, one for each dimension - these must be built separately.
 
-If you are unable to access git, you may download a compressed tar-file containing the code from the ['Releases'](https://github.com/Warwick-Plasma/epoch/releases)
-section on the EPOCH GitHub webpage. Note that this will not include any bug-fixes since 
+If you are unable to access git, you may download a compressed tar-file containing the code from the [latest release](https://github.com/epochpic/epoch/releases/latest)
+on the EPOCH GitHub webpage. Note that this will not include any bug-fixes since
 the last release, so it is strongly recommended to use the git installation.
 
 # Building the code

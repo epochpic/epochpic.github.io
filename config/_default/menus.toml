@@ -14,6 +14,11 @@
   weight = 20
 
 [[main]]
+  name = "Download"
+  url = "https://github.com/epochpic/epoch/releases/latest"
+  weight = 25
+
+[[main]]
   name = "User Guide"
   url = "/documentation.html"
   weight = 30
