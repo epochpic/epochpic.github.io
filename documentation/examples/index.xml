@@ -238,7 +238,7 @@ code.&lt;/p>
 &lt;li>Login to workstation using guest account.&lt;/li>
 &lt;li>Open a terminal.&lt;/li>
 &lt;li>Type the following command at the prompt:
-&lt;code>git clone --recursive https://github.com/Warwick-Plasma/epoch.git&lt;/code>&lt;/li>
+&lt;code>git clone --recursive https://github.com/epochpic/epoch.git&lt;/code>&lt;/li>
 &lt;/ol>
 &lt;p>You will now have a directory called &amp;lsquo;epoch&amp;rsquo;. Inside this directory will
 be three EPOCH sub-directories epoch1d, epoch2d and epoch3d, an SDF
@@ -252,7 +252,7 @@ parallel job: &lt;code>&amp;gt; echo Data | mpiexec -n 4 bin/epoch2d&lt;/code>&l
 &lt;p>&lt;strong>Note:&lt;/strong> If you don&amp;rsquo;t have git on your home computer you can always
 download a tar file of epoch when you return to your lab. This you get
 from the
-&lt;a href="https://github.com/Warwick-Plasma/epoch/releases" target="_blank" rel="noopener">&amp;lsquo;Releases&amp;rsquo;&lt;/a>
+&lt;a href="https://github.com/epochpic/epoch/releases" target="_blank" rel="noopener">&amp;lsquo;Releases&amp;rsquo;&lt;/a>
 section on the EPOCH GitHub webpage. However I recommend
 you get, and learn, git and join the 21st century.&lt;/p>
 &lt;h1 id="getting_started_with_epoch">Getting Started with EPOCH&lt;/h1>
@@ -1557,7 +1557,7 @@ code will fail to run if the needed species are not specified.&lt;/p>
 &lt;h3 id="bug_reports_feature_requests_and_questions">Bug reports, feature requests and questions&lt;/h3>
 &lt;p>All questions and requests after the workshop should be posted on the
 GitHub EPOCH project
-&lt;a href="https://github.com/Warwick-Plasma/epoch" target="_blank" rel="noopener">web page&lt;/a>&lt;/p>
+&lt;a href="https://github.com/epochpic/epoch" target="_blank" rel="noopener">web page&lt;/a>&lt;/p>
 &lt;h3 id="the_visit_programme">The VisIt programme&lt;/h3>
 &lt;p>The VisIt programme is free. It can be downloaded from
 &lt;a href="https://wci.llnl.gov/simulation/computer-codes/visit/">https://wci.llnl.gov/simulation/computer-codes/visit/&lt;/a> There are many

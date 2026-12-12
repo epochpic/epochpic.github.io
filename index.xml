@@ -1356,14 +1356,14 @@ modern features and to structure the code in such a way that future
 expansion of the code is made as easy as possible.&lt;/p>
 &lt;h2 id="how_do_i_obtain_the_code">How do I obtain the code?&lt;/h2>
 &lt;p>The latest version of &lt;strong>EPOCH&lt;/strong> can be found on GitHub at
-&lt;a href="https://github.com/Warwick-Plasma/epoch">https://github.com/Warwick-Plasma/epoch&lt;/a>&lt;/p>
+&lt;a href="https://github.com/epochpic/epoch">https://github.com/epochpic/epoch&lt;/a>&lt;/p>
 &lt;p>A tarred and gzipped archive (commonly referred to as a tarball) of the latest
 release is always made available in the
-&lt;a href="https://github.com/Warwick-Plasma/epoch/releases" target="_blank" rel="noopener">Releases&lt;/a> section&lt;/p>
+&lt;a href="https://github.com/epochpic/epoch/releases" target="_blank" rel="noopener">Releases&lt;/a> section&lt;/p>
 &lt;p>Alternately, using git the code can be cloned using the following command.
 Note that it is important to include the &amp;lsquo;&amp;lsquo;recursive&amp;rsquo;&amp;rsquo; flag in order to
 download the SDF submodules..&lt;/p>
-&lt;p>&lt;code>git clone &amp;ndash;recursive &lt;a href="https://github.com/Warwick-Plasma/epoch.git">https://github.com/Warwick-Plasma/epoch.git&lt;/a>&lt;/code>&lt;/p>
+&lt;p>&lt;code>git clone &amp;ndash;recursive &lt;a href="https://github.com/epochpic/epoch.git">https://github.com/epochpic/epoch.git&lt;/a>&lt;/code>&lt;/p>
 &lt;h2 id="what-normalisations-are-used-in-epoch">What normalisations are used in &lt;strong>EPOCH&lt;/strong>?&lt;/h2>
 &lt;p>Since the idea from the start was that &lt;strong>EPOCH&lt;/strong> would be used by a
 large number of different users and that it should be as easy as
@@ -2157,7 +2157,7 @@ extracted contents will consist of a directory named
 number) and the subdirectories and files listed below.&lt;/p>
 &lt;p>Alternatively, if the code is checked out from the GitHub git repository
 with the command&lt;/p>
-&lt;p>&lt;code>git clone --recursive https://github.com/Warwick-Plasma/epoch.git&lt;/code>&lt;/p>
+&lt;p>&lt;code>git clone --recursive https://github.com/epochpic/epoch.git&lt;/code>&lt;/p>
 &lt;p>then the directory will be &amp;ldquo;&lt;code>$HOME/epoch&lt;/code>&amp;rdquo;.&lt;/p>
 &lt;p>Once the code has been obtained, the top-level directory will contain
 the following 4 directories and several files&lt;/p>
@@ -4724,10 +4724,8 @@ specifying the Coulomb logarithm to use when scattering the
 particles or to the special value &amp;ldquo;auto&amp;rdquo;. If &amp;ldquo;auto&amp;rdquo; is used then the
 routine will calculate a value based on the local temperature and
 density of the particle species being scattered, along with the two
-particle charges. If omitted, the default value is &amp;ldquo;auto&amp;rdquo;. Must be&lt;/p>
-&lt;blockquote>
-&lt;p>0.0.&lt;/p>
-&lt;/blockquote>
+particle charges. If omitted, the default value is &amp;ldquo;auto&amp;rdquo;. A real
+value must be greater than zero.&lt;/p>
 &lt;/li>
 &lt;li>
 &lt;p>&lt;code>collide&lt;/code> - This sets up a symmetric square matrix of
@@ -8491,7 +8489,7 @@ code.&lt;/p>
 &lt;li>Login to workstation using guest account.&lt;/li>
 &lt;li>Open a terminal.&lt;/li>
 &lt;li>Type the following command at the prompt:
-&lt;code>git clone --recursive https://github.com/Warwick-Plasma/epoch.git&lt;/code>&lt;/li>
+&lt;code>git clone --recursive https://github.com/epochpic/epoch.git&lt;/code>&lt;/li>
 &lt;/ol>
 &lt;p>You will now have a directory called &amp;lsquo;epoch&amp;rsquo;. Inside this directory will
 be three EPOCH sub-directories epoch1d, epoch2d and epoch3d, an SDF
@@ -8505,7 +8503,7 @@ parallel job: &lt;code>&amp;gt; echo Data | mpiexec -n 4 bin/epoch2d&lt;/code>&l
 &lt;p>&lt;strong>Note:&lt;/strong> If you don&amp;rsquo;t have git on your home computer you can always
 download a tar file of epoch when you return to your lab. This you get
 from the
-&lt;a href="https://github.com/Warwick-Plasma/epoch/releases" target="_blank" rel="noopener">&amp;lsquo;Releases&amp;rsquo;&lt;/a>
+&lt;a href="https://github.com/epochpic/epoch/releases" target="_blank" rel="noopener">&amp;lsquo;Releases&amp;rsquo;&lt;/a>
 section on the EPOCH GitHub webpage. However I recommend
 you get, and learn, git and join the 21st century.&lt;/p>
 &lt;h1 id="getting_started_with_epoch">Getting Started with EPOCH&lt;/h1>
@@ -9810,7 +9808,7 @@ code will fail to run if the needed species are not specified.&lt;/p>
 &lt;h3 id="bug_reports_feature_requests_and_questions">Bug reports, feature requests and questions&lt;/h3>
 &lt;p>All questions and requests after the workshop should be posted on the
 GitHub EPOCH project
-&lt;a href="https://github.com/Warwick-Plasma/epoch" target="_blank" rel="noopener">web page&lt;/a>&lt;/p>
+&lt;a href="https://github.com/epochpic/epoch" target="_blank" rel="noopener">web page&lt;/a>&lt;/p>
 &lt;h3 id="the_visit_programme">The VisIt programme&lt;/h3>
 &lt;p>The VisIt programme is free. It can be downloaded from
 &lt;a href="https://wci.llnl.gov/simulation/computer-codes/visit/">https://wci.llnl.gov/simulation/computer-codes/visit/&lt;/a> There are many
