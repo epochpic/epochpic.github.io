@@ -2659,7 +2659,9 @@ limits are appropriate for both electrons and ions, so usually for a
 given dist_fn block only electrons or ions are considered. It is
 possible to have two dist_fn blocks with the same name but different
 ranges and different include_species settings produce the effect of a
-single diagnostic for all species in the output file.&lt;/li>
+single diagnostic for all species in the output file. A species is only
+output if it contains particles at the time of the dump; for example,
+ionisation states which have not yet been populated are skipped.&lt;/li>
 &lt;li>&lt;code>output_deltaf&lt;/code> - If set to &amp;ldquo;T&amp;rdquo;, the particle weights used
 in calculating the distribution function is adjusted by subtracting the
 Delta-f distribution function for the particle species. The default
