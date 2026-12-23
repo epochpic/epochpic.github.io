@@ -302,6 +302,21 @@ end
 fclose(fileID);
 ```
 
+The equivalent file can be written in Python using NumPy
+
+```python
+import numpy as np
+
+nx = 500
+ny = 100
+
+# Rows are y and columns are x. NumPy writes in row-major (C) order, so a
+# full line of x values is written before moving onto the next y
+ix = np.arange(1, nx + 1)
+density = np.tile(np.abs(np.sin(ix / 20)), (ny, 1))
+density.astype(np.float64).tofile('density.bin')
+```
+
 An input deck was created to read this binary, where I have specified the full
 path to the binary file position
 
@@ -476,6 +491,33 @@ fclose(x_file);
 fclose(y_file);
 fclose(w_file);
 fclose(px_file);
+```
+
+The equivalent files can be written in Python using NumPy
+
+```python
+import numpy as np
+
+# Simulation parameters
+part_count = 100000
+x_min = 0
+x_max = 25.0e-6
+y_min = -5.0e-6
+y_max = 5.0e-6
+px0 = 1.0e-23
+
+# Set particle properties
+rng = np.random.default_rng()
+x_vals = rng.uniform(x_min, x_max, part_count)
+y_vals = rng.uniform(y_min, y_max, part_count)
+w_vals = np.full(part_count, 10.0)
+px_vals = np.where(y_vals < 0, -px0, px0)
+
+# Write files
+x_vals.astype(np.float64).tofile('x.bin')
+y_vals.astype(np.float64).tofile('y.bin')
+w_vals.astype(np.float64).tofile('w.bin')
+px_vals.astype(np.float64).tofile('px.bin')
 ```
 
 To load these macro-particles into the simulation, the following input.deck was 
