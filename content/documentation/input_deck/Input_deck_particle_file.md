@@ -41,8 +41,9 @@ Specifying a particles_from_file block for a species causes EPOCH to
 load the per-particle data from the specified files. Data files are
 assumed to be in order such that the first variable in each file will be
 attributed to one particle, the second variable in each file to a second
-electron, and so on. A target species to load to, as well as particle
-position and weight data (unless has been set) must be supplied. With
+particle, and so on. A target species to load to, as well as particle
+position and weight data (unless the code has been compiled with
+`PER_SPECIES_WEIGHT`) must be supplied. With
 the exception of particle ID, any optional parameters which are left
 unspecified will be initialised to zero.
 If the code has been compiled with or then particle IDs may be loaded
