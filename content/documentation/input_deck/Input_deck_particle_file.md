@@ -27,8 +27,8 @@ begin:particles_from_file
    # Load mandatory data for 3D simulation
    x_data = "xdata.dat"
    y_data = "ydata.dat"
-   z_data = "ydata.dat"
-   w_data = "ydata.dat"
+   z_data = "zdata.dat"
+   w_data = "wdata.dat"
 
    # Load particle ids in 4 byte int format,
    # ignoring first 8 bytes of file 
