@@ -5474,8 +5474,8 @@ species = &amp;quot;electron&amp;quot;
 # Load mandatory data for 3D simulation
 x_data = &amp;quot;xdata.dat&amp;quot;
 y_data = &amp;quot;ydata.dat&amp;quot;
-z_data = &amp;quot;ydata.dat&amp;quot;
-w_data = &amp;quot;ydata.dat&amp;quot;
+z_data = &amp;quot;zdata.dat&amp;quot;
+w_data = &amp;quot;wdata.dat&amp;quot;
 # Load particle ids in 4 byte int format,
 # ignoring first 8 bytes of file
 #offset = 8
@@ -5486,11 +5486,13 @@ end:particles_from_file
 load the per-particle data from the specified files. Data files are
 assumed to be in order such that the first variable in each file will be
 attributed to one particle, the second variable in each file to a second
-electron, and so on. A target species to load to, as well as particle
-position and weight data (unless has been set) must be supplied. With
+particle, and so on. A target species to load to, as well as particle
+position and weight data (unless the code has been compiled with
+&lt;code>PER_SPECIES_WEIGHT&lt;/code>) must be supplied. With
 the exception of particle ID, any optional parameters which are left
 unspecified will be initialised to zero.
-If the code has been compiled with or then particle IDs may be loaded
+If the code has been compiled with &lt;code>PARTICLE_ID&lt;/code> or &lt;code>PARTICLE_ID4&lt;/code> then
+particle IDs may be loaded
 from a raw binary file of integers of either size 4 or size 8 regardless
 of the compile time flag choice. If no particle ID data is supplied, IDs
 will be generated sequentially from 1.
@@ -5519,12 +5521,13 @@ data in $kg,ms^{-1}$. The default value is zero.&lt;/p>
 &lt;/li>
 &lt;li>
 &lt;p>&lt;code>id{4,8}_data&lt;/code> - File containing particle IDs in either
-4 or 8 byte unsigned integer representation.&lt;/p>
+4 or 8 byte signed integer representation.&lt;/p>
 &lt;/li>
 &lt;li>
 &lt;p>&lt;code>offset&lt;/code> - File offset. Number of bytes at the head of
-the file to be ignored, may be specified multiple times. see for
-more details of behaviour.&lt;/p>
+the file to be ignored, may be specified multiple times. It
+applies to all data files listed after it in the block. See
+&lt;a href="/documentation/input_deck/binary_files">binary files&lt;/a> for more details of behaviour.&lt;/p>
 &lt;/li>
 &lt;/ul>
 &lt;!-- ######################## Cross references ######################## --></description></item><item><title>Binary files</title><link>/documentation/input_deck/binary_files.html</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/documentation/input_deck/binary_files.html</guid><description>&lt;p>There are several input deck blocks which can read conditions directly
