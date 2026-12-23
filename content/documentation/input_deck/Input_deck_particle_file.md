@@ -67,7 +67,7 @@ must be supplied.
 -   `{px,py,pz}_data` - File containing particle momentum
     data in $kg\,ms^{-1}$. The default value is zero.
 -   `id{4,8}_data` - File containing particle IDs in either
-    4 or 8 byte unsigned integer representation.
+    4 or 8 byte signed integer representation.
 -   `offset` - File offset. Number of bytes at the head of
     the file to be ignored, may be specified multiple times. see for
     more details of behaviour.
