@@ -46,7 +46,8 @@ position and weight data (unless the code has been compiled with
 `PER_SPECIES_WEIGHT`) must be supplied. With
 the exception of particle ID, any optional parameters which are left
 unspecified will be initialised to zero.
-If the code has been compiled with or then particle IDs may be loaded
+If the code has been compiled with `PARTICLE_ID` or `PARTICLE_ID4` then
+particle IDs may be loaded
 from a raw binary file of integers of either size 4 or size 8 regardless
 of the compile time flag choice. If no particle ID data is supplied, IDs
 will be generated sequentially from 1.
