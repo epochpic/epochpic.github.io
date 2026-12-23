@@ -69,8 +69,9 @@ must be supplied.
 -   `id{4,8}_data` - File containing particle IDs in either
     4 or 8 byte signed integer representation.
 -   `offset` - File offset. Number of bytes at the head of
-    the file to be ignored, may be specified multiple times. see for
-    more details of behaviour.
+    the file to be ignored, may be specified multiple times. It
+    applies to all data files listed after it in the block. See
+    [binary files][Binary_files] for more details of behaviour.
 
 
 
@@ -78,3 +79,4 @@ must be supplied.
 
 
 [Input_deck]: /documentation/input_deck/input_deck
+[Binary_files]: /documentation/input_deck/binary_files
